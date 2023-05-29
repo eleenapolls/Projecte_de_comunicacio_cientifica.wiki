@@ -6,4 +6,4 @@ In this project we do an implementation of a canonic genetic algorithm as a resu
 
 Here you can add whatever you like, including motivations, methods etc.
 
-Please point at "Wiki Pages" (here on the right), e.g. you can address the reader to [Data structures](https://github.com/demetrio-ferro/com_cient_asignatura/wiki/Data-structures), [Analysis structure](https://github.com/demetrio-ferro/com_cient_asignatura/wiki/Analysis-structure) or [Result Figures](https://github.com/demetrio-ferro/com_cient_asignatura/wiki/Result-Figures)
+Please have a look at "Wiki Pages" (here on the right) if you would like to know more about the code. Click on [Data structures](https://github.com/demetrio-ferro/com_cient_asignatura/wiki/Data-structures), [Analysis structure](https://github.com/demetrio-ferro/com_cient_asignatura/wiki/Analysis-structure) or [Result Figures](https://github.com/demetrio-ferro/com_cient_asignatura/wiki/Result-Figures)
