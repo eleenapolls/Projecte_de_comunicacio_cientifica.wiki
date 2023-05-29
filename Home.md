@@ -6,4 +6,4 @@ Personally, as someone who is learning how to program, developing programs and e
 
 Firstly, I focused on each function separately to make sure that they return what I wanted to. Afterwards, I developed the main function called algorisme_genetic_canonic to carry out the whole algorithm. 
 
-Please have a look at "Wiki Pages" (here on the right) if you would like to know more about the code. Click on [Data structures](https://github.com/demetrio-ferro/com_cient_asignatura/wiki/Data-structures), [Analysis structure](https://github.com/demetrio-ferro/com_cient_asignatura/wiki/Analysis-structure) or [Result Figures](https://github.com/demetrio-ferro/com_cient_asignatura/wiki/Result-Figures)
+Please have a look at "Wiki Pages" (here on the right) if you would like to know more about the code. 
