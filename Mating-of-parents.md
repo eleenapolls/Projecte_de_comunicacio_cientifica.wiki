@@ -1,3 +1,5 @@
+**def mate(p1, p2, nu):**
+
 The aim of this code fragment is to perform the mating or crossover operation between two parent individuals, generating two offspring individuals that inherit genetic information from both parents in a genetic algorithm. The choice of the crossover point is determined by the random number `u`, and the parameter `nu` influences the distribution of the crossover points.
 
 1. The `mate` function takes three arguments: `p1` and `p2` (the parent individuals) and `nu` (a parameter).
